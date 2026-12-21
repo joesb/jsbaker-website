@@ -2164,7 +2164,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    resend: "npm:^6.45.0"
+    resend: "npm:^6.49.0"
     rimraf: "npm:^6.1.5"
     sass: "npm:^1.109.0"
     sass-autoprefixer: "npm:^1.0.1"
@@ -3030,9 +3030,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"resend@npm:^6.45.0":
-  version: 6.45.0
-  resolution: "resend@npm:6.45.0"
+"resend@npm:^6.49.0":
+  version: 6.49.0
+  resolution: "resend@npm:6.49.0"
   dependencies:
     postal-mime: "npm:2.7.6"
     standardwebhooks: "npm:1.1.1"
@@ -3041,7 +3041,7 @@ __metadata:
   peerDependenciesMeta:
     "@react-email/render":
       optional: true
-  checksum: 10c0/2d07477df6f809a1754bcbfdeda883acfc81372ea12378e0c3788556c9eeee20ba32b4264d9657a6a929143fa30f84d976f6b967c5b1a93f735963b0ae986817
+  checksum: 10c0/7abb37a52571bdb644dea19990af1d88f73cc5f5747210e5485a99a9f0f4c35b0c01aecc2cc451c0e5903b0c24aad9acd0a1b32c7376254e80ba46076c578f7f
   languageName: node
   linkType: hard
 
