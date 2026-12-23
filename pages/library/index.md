@@ -20,12 +20,12 @@ indexListClass: "site-content--surface-dark site-content--surface-violet"
 tags:
   '#reading'
 order: -10
-listFooter: |
-  ---
-
-  *This site contains affiliate links. As a [Bookshop.org affiliate](https://uk.bookshop.org/shop/drbslibrary){target=_blank rel="noopener noreferrer"}, I earn a little something from qualifying purchases.{.small .italic}
 image:
   social: /static/images/oldbooks/pexels-tima-miroshnichenko-9572619.jpg
 redirectFrom:
   - /reading/old-books/
+listFooter: |
+  ---
+
+  *This site contains affiliate links. As a [Bookshop.org affiliate](https://uk.bookshop.org/shop/drbslibrary){target=_blank rel="noopener noreferrer"}, I earn a little something from qualifying purchases.{.small .italic}
 ---

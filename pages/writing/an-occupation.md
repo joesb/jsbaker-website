@@ -1,5 +1,5 @@
 ---
-title: "She Wonders With Juliet"
+title: "An Occupation"
 description: "Who is who and who am I?"
 layout: page.njk
 date: 2026-04-14
@@ -7,6 +7,9 @@ promoted: true
 sharePage: true
 showMetadata: false
 showDescription: false
+redirectFrom:
+  - /writing/she-wonders-with-juliet/
+  - /writing/she-wonders-with-juliet
 order: -1
 tags:
   - Short Story
@@ -14,21 +17,21 @@ tags:
 page:
   class: "page--with-hero page--writing page--writing--light page--short-story"
 image:
-  path: "/static/images/source/pexels-pum-pumz-1254330126-28439653.jpg"
-  alt: "A detailed close-up of a blooming pink and white rose with soft green leaves"
+  path: "/static/images/source/pexels-neosiam-685674.jpg"
+  alt: "A close-up of a Guy Fawkes mask"
   class:
     - image-obj-cover
-    - image-darken-10
+    - image-darken-25
   # pictureClass: "content-canvas-item-right content-canvas-item-right--span-3"
   pictureClass:
     # page: "content-canvas-item-full picture--hero"
     list: "index-list__item__picture"
   figureClass:
     page: "content-canvas-item-full figure--hero"
-  credit: "Photo by <a href=\"https://www.pexels.com/@pum-pumz-1254330126/\">Pum PumZ</a> on <a href=\"https://www.pexels.com/photo/close-up-of-a-pink-and-white-rose-bloom-28439653/\">Pexels</a>"
+  credit: "Photo by <a href=\"https://www.pexels.com/@neosiam/\">NEOSiAM</a> on <a href=\"https://www.pexels.com/photo/close-up-photo-of-guy-fawkes-mask-685674/\">Pexels</a>"
 ---
 
-<span class="text-uppercase bold">The table is still set,</span> if you can call it that at the end of the meal, the detritus scattered across it, and Hannah feels the urge to get a cloth to wipe away the spilt water, the stray shavings of parmesan, the oily drips of salad dressing, but she doesn’t move. Not yet. She is unable to move, in truth, because she is waiting and while she waits she stares.
+**The table is still set,**{.text-uppercase .bold} if you can call it that at the end of the meal, the detritus scattered across it, and Hannah feels the urge to get a cloth to wipe away the spilt water, the stray shavings of parmesan, the oily drips of salad dressing, but she doesn’t move. Not yet. She is unable to move, in truth, because she is waiting and while she waits she stares.
 
 She is dressed for the occasion, dressed to receive as her mother would have said. Though it was just the two of them, her and Leo, had only ever been the two of them, no friends or guests invited, and only a minor celebration, to herald the weekend. Though it was the end of a climactic week for her, an important week, a watershed. And he had to leave to meet friends across the city for their wild weekend in Wales, downhill bikes in the Black Mountains, so it had its natural morphology anyway, this meal. They both knew that.
 
