@@ -64,8 +64,8 @@ reviews:
       type: Fiction
       month: 10
       urls:
-        book: https://app.thestorygraph.com/books/2bafdfb0-9640-440f-b117-359cfcd77ad8
-        cover: https://cdn.thestorygraph.com/6vpfmzgjmw2onyjns47bf8f14mkq
+        book: https://app.thestorygraph.com/books/eb5e7a8f-b777-40c4-80f8-8cdefd99b101
+        cover: https://cdn.thestorygraph.com/usl6ndoupw13x7ej1axzpq8kdp2v
       text: |
         A modern bildungsroman, a whole-life story of a man whose life gets shaped by forces he barely steers. István is deliberately blank and the pleasure in the reading is in the accumulation and the drift of the character rather than in his interior life. It felt like a properly Greek story — comedy and tragedy, rise and fall.
     -
