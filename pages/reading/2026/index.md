@@ -520,7 +520,7 @@ reviews:
           A great fictionalisation of the [Cambridge Five](https://spyscape.com/article/the-cambridge-spy-scandal-that-haunts-britain){target=_blank rel="noopener noreferrer"} and excellent companion for *Tinker, Tailor*.
 ---
 
-I managed to read 48 books and 16,500 pages in 2026 — more than I was expecting.
+I managed to read 48 books and around 16,500 pages in 2026 — more than I was expecting.
 
 I keep track of my reading on [The StoryGraph](https://app.thestorygraph.com/) — a very nice independent alternative to GoodReads. You can find me over there at [@joesb](https://app.thestorygraph.com/profile/joesb).
 
