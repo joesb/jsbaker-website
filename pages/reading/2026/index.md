@@ -69,6 +69,15 @@ reviews:
             cover: https://cdn.thestorygraph.com/z65nhzqhxu2gs7zzfbtlmbmrw2bo
           text: |
             Stunning. One my favourite novels ever. Non-linear, idiosyncratic, a brilliant tale of motherhood, trauma, and the legacy of oppression. A masterpiece.
+        -
+          title: Flesh
+          author: David Szalay
+          month: 10
+          urls:
+            book: https://app.thestorygraph.com/books/eb5e7a8f-b777-40c4-80f8-8cdefd99b101
+            cover: https://cdn.thestorygraph.com/usl6ndoupw13x7ej1axzpq8kdp2v
+          text: |
+            A modern bildungsroman, a whole-life story of a man whose life gets shaped by forces he barely steers. István is deliberately blank and the pleasure in the reading is in the accumulation and the drift of the character rather than in his interior life. It felt like a properly Greek story — comedy and tragedy, rise and fall.
     nonFiction:
       title: The Best Non-Fiction of 2026
       list:
@@ -163,16 +172,6 @@ reviews:
           cover: https://cdn.thestorygraph.com/4232lmsp6flmmj759aottr5uweld
         text: |
           A good book but slow. The political and societal backdrop worked well for me as atmosphere, but I felt like they were just that, the context for the characters and not something that really shaped them or they grappled with. And there was a long wait for the tension to really build.
-      -
-        title: Flesh
-        author: David Szalay
-        type: Fiction
-        month: 10
-        urls:
-          book: https://app.thestorygraph.com/books/2bafdfb0-9640-440f-b117-359cfcd77ad8
-          cover: https://cdn.thestorygraph.com/6vpfmzgjmw2onyjns47bf8f14mkq
-        text: |
-          A modern bildungsroman, a whole-life story of a man whose life gets shaped by forces he barely steers. István is deliberately blank and the pleasure in the reading is in the accumulation and the drift of the character rather than in his interior life. It felt like a properly Greek story — comedy and tragedy, rise and fall.
       -
         title: The Looking Glass War
         author: John le Carré
@@ -532,3 +531,5 @@ StoryGraph's summary of [my reading year for 2026](https://app.thestorygraph.com
 > A steady rhythm of stories kept the year moving along nicely.
 
 ![Books and pages read per month in 2026](/static/images/source/storygraph/sg-reading-2026.png)
+
+---
