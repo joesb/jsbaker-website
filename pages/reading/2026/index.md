@@ -1,6 +1,6 @@
 ---
 title: "The Best Books of 2026"
-description: "The books I've read in 2026, fiction and non-fiction … plus the other stuff as well"
+description: "The best books I read in 2026, fiction and non-fiction … plus the other stuff as well"
 layout: review.njk
 date: 2027-01-01T16:56:21Z
 promoted: true
