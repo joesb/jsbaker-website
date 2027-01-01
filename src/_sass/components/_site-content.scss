@@ -110,3 +110,10 @@ SITE CONTENT
     }
   }
 }
+
+h1[id],
+h2[id],
+h3[id],
+h4[id] {
+  scroll-margin-top: px-to-rem.px-to-rem(220px);
+}
