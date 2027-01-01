@@ -18,7 +18,7 @@ image:
 {% macro reviewItem(review) %}
   <div class="review-item" itemscope itemtype="https://schema.org/Book">
     <div class="review-item--key-data">
-      <h3 class="review-item--title heading-v-wide">
+      <h3 class="review-item--title heading-v-wide" id="{{ review.title | slug }}">
         <a href="{{ review.urls.book }}" rel="noopener noreferrer" target="_blank" itemprop="name">{{ review.title }}</a>
         <a class="direct-link visually-hidden" href="#{{ review.title | slug }}" aria-hidden="true">#</a>
       {% if review.audiobook %}
@@ -98,13 +98,13 @@ image:
 <div class="review-item review-item-mini{% if review.urls.cover %} review-item-mini-with-cover{% endif %} review-key-data" itemscope itemtype="https://schema.org/Book">
   <div class="review-item--key-data">
     <div class="review-item-title">
-      <h3 class="heading-v-wide h4-style">
+      <h4 class="heading-v-wide h4-style" id="{{ review.title | slug }}">
         <a href="{{ review.urls.book }}" rel="noopener noreferrer" target="_blank" itemprop="name">{{ review.title }}</a>
         <a class="direct-link visually-hidden" href="#{{ review.title | slug }}" aria-hidden="true">#</a>
       {% if review.audiobook %}
         <em class="small">(audiobook)</em>
       {% endif %}
-      </h3>
+      </h4>
 
       {% if review.subtitle %}
       <p class="review-item-subtitle margin-block-start-nil bold headings-font">— {{ review.subtitle }}</p>
